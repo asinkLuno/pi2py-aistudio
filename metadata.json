@@ -1,0 +1,5 @@
+{
+  "name": "pi2py",
+  "description": "Web bridge and workbench for the pi agent runtime (@earendil-works/pi-agent-core), MCP tool server, flow orchestrator, and documentation.",
+  "requestFramePermissions": []
+}

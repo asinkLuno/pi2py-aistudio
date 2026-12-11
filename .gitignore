@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Node
+node_modules/
+
+# Claude Code local settings
+.claude/
+
+# MkDocs
+site/
+
+# Example run artifacts
+logs/
+
+# Metrics tooling (crapper / mutator / coverage)
+.metrics/
+.coverage
+coverage.lcov
